@@ -1,4 +1,4 @@
-<img src="../images/walkRight-checkerboard.png" align="right" />
+<img src="images/walkRight-checkerboard.png" align="right" />
 We're looking for people to take part in researching the order, duration, position, and more of each frame in each animation sequence that Link can perform. You can view the assignments or claim your own animation to decipher <a href="https://docs.google.com/spreadsheets/d/1tIDlgHgEiTTIOwNpaeTvaSxEUSuItPsm_Ay7KWWw5Mo#gid=1280999276">here</a>.<br />
 <br />
 Here's an example of the <code>walkRight</code>animation.
