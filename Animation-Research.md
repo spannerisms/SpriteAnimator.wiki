@@ -1,9 +1,7 @@
 <img src="images/walkRight-checkerboard.png" align="right" />
 We're looking for people to take part in researching the order, duration, position, and more of each frame in each animation sequence that Link can perform. You can view the assignments or claim your own animation to decipher <a href="https://docs.google.com/spreadsheets/d/1tIDlgHgEiTTIOwNpaeTvaSxEUSuItPsm_Ay7KWWw5Mo#gid=1280999276">here</a>.<br />
 <br />
-Here's an example of the <code>walkRight</code>animation.
-<pre>
-Walk right (Shadow {1,1}) // Name (Shadow placement {})
+Here's an example of the <code>walkRight</code>animation. See below for a visual guide to origin points and coordinate values.<pre>Walk right (Shadow {1,1}) // Name (Shadow placement {})
 
 Stand:                    // Neutral standing before animating
 A0{-1,0}, B0{0,8}
@@ -17,4 +15,4 @@ A0 {-1,-1}, R6 {0,8}  Fx3
 K3 {0,-1}, R7 {0,8} Fx2
 K4 {0,0}, S3 {0,8} Fx1
 A0 {-1,0}, B0 {0,8} Fx2
-</pre>
+</pre><img src="images/datadescription.png" />
