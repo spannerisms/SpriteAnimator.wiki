@@ -7,7 +7,7 @@ All sprites should be positioned around a fixed point: the shadow, or the origin
 <img src="images/shadow-box.png" align="right" />
 When an animation has a shadow, its shadow is contained at the bottom of a 16x16 box whose top-left corner is positioned at {0,8}.
 
-When an animation has no shadow, place the top link sprite's top-left at {0,0}, and continue from there.
+When an animation has no shadow, place the top sprite's top-left corner at {0,0}, and continue from there.
 
 Here's an example of the <code>walkRight</code>animation. See below for a visual guide to origin points and coordinate values.<pre>Walk right // Name)
 
