@@ -5,7 +5,7 @@ We're looking for people to take part in researching the order, duration, positi
 All sprites should be positioned around a fixed point: the shadow, or the origin {0,0} if the animation has no shadow.
 
 <img src="images/shadow-box.png" align="right" />
-When an animation has a shadow, its shadow is contained at the bottom of a 16x16 box whose top-left corner is positioned at {0,8}.
+When an animation has a shadow, its shadow is contained at the bottom of a 16x16 box whose top-left corner is positioned at {0,7}.
 
 When an animation has no shadow, place the top sprite's top-left corner at {0,0}, and continue from there.
 
