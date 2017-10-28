@@ -1,1 +1,2 @@
-<a href="../releases">SpriteAnimator Releases</a>
+* [SpriteAnimator Releases](../releases)
+* [SpriteAnimator Source](../../)
