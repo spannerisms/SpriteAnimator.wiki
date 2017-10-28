@@ -1,2 +1,2 @@
 * [SpriteAnimator Releases](../releases)
-* [SpriteAnimator Source](../../)
+* [SpriteAnimator Source](../)
