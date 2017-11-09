@@ -1,1 +1,3 @@
-Welcome to the SpriteAnimator wiki!
+**SpriteAnimator** is a part of **[ALttPNG](https://github.com/fatmanspanda/ALttPNG/wiki)**.
+
+[[Changelog]]
