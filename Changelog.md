@@ -1,14 +1,16 @@
 You can always find the latest release as part of the [ALttPNG Suite](https://github.com/fatmanspanda/ALttPNG/releases).
 
+* v1.5
+  * Updated `ZSPR` 1.0 specs
+  * Database migrated to a `json`
+  * Improved backgrounds; added more, detail and pizzazz added to existing backgrounds
+  * The ability to move character sprites by clicking/dragging mouse
+  * Check out the newly-edited readme; it's now useful!
+
 * v1.4
   * Update closer to `ZSPR` 1.0 specs
-    * All Programs
-      * Endianness of offset and length fields corrected
-      * Writing custom glove upgrade colors not accidentally omitted
-      * Fixed some misplaced variables
-    * Just SpriteAnimator
-      * A couple errors were corrected.
-      * Failing to load a file no longer replaces the bad file name into the file name field.
+  * A couple errors were corrected.
+  * Failing to load a file no longer replaces the bad file name into the file name field.
 
 * v1.0
   * All Animations are complete
